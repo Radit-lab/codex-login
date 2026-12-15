@@ -58,6 +58,26 @@
 
 ---
 
+## 🤖 One-prompt setup with your AI agent
+
+Don't want to do the steps yourself? Paste this into Claude Code, OpenCode,
+Codex, or any coding agent:
+
+```text
+Set up this repository for me:
+https://github.com/Radit-lab/codex-phone-verification-alternative
+Read AGENTS.md in the repo and follow its setup playbook exactly.
+Install and start OmniRoute if needed, then give me the Sign in with
+ChatGPT link so I can sign in myself. Verify everything with the
+doctor and test-model commands, then configure my coding tool.
+```
+
+The agent reads [AGENTS.md](AGENTS.md), does the installation and diagnosis
+itself, and only asks you for the one step only you can do: signing in to
+ChatGPT in your browser.
+
+---
+
 ## 😖 The problem
 
 **Codex phone number required? Codex login phone verification blocking your coding setup?**
@@ -179,6 +199,7 @@ Model:    a chatgpt-provider model id from GET /v1/models
 
 | Command | What it does |
 |---|---|
+| `setup [--base-url URL]` | Diagnose, then print the numbered setup plan for you or your AI agent |
 | `doctor [--base-url URL] [--callback-port N] [--json]` | Detect OmniRoute/OpenCode/Codex installs, version support, server reachability, providers in `/v1/models`, callback-port conflicts |
 | `report [--out report.json]` | Sanitized diagnostic report (tokens, emails, client ids redacted) |
 | `open [--launch]` | Print (or open) the Sign in with ChatGPT connection page |
@@ -199,6 +220,7 @@ Model:    a chatgpt-provider model id from GET /v1/models
 | [Troubleshooting](docs/troubleshooting.md) | Callback, expired auth, scope, and quota errors |
 | [FAQ](docs/faq.md) | Honest answers, including the phone-number question |
 | [Architecture](docs/architecture.md) | Sequence diagram and module map |
+| [Agent setup](docs/agent-setup.md) | Walkthrough for AI agents doing the setup |
 
 ---
 

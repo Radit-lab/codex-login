@@ -1,0 +1,32 @@
+# Codex Phone Verification Alternative — Direct ChatGPT OAuth Integration
+
+> Supported alternative to Codex CLI authentication: use OmniRoute's
+> Sign in with ChatGPT provider (direct ChatGPT OAuth / Dynamic Agent OAuth)
+> instead of the Codex provider that may demand phone verification.
+> Includes a diagnostic CLI (doctor/report/open/test-model/explain/classify/setup),
+> verified upstream research, and troubleshooting. Not a verification bypass.
+
+AI agents: read AGENTS.md first and follow its setup playbook.
+Repository: https://github.com/Radit-lab/codex-phone-verification-alternative
+
+## Key facts
+- OmniRoute provider to connect: chatgpt (Sign in with ChatGPT), NOT codex
+- Minimum OmniRoute version: 3.8.54
+- Install: npm install -g omniroute ; start: omniroute
+- Connect page: http://127.0.0.1:20128/dashboard/providers/chatgpt/connect
+- Diagnose: node src/cli.mjs setup  (then doctor, then test-model)
+- Coding tool base URL: http://localhost:20128/v1
+- Model ids: chatgpt/<model-id> from GET /v1/models
+- The only manual step is the user signing in to ChatGPT in their browser.
+- If OpenAI requires phone verification for the account, it is mandatory.
+
+## Docs
+- AGENTS.md — agent setup playbook
+- docs/agent-setup.md — detailed agent walkthrough
+- docs/installation.md — Windows, Linux, macOS
+- docs/authentication-guide.md — step-by-step connection
+- docs/oauth-comparison.md — Codex OAuth vs direct ChatGPT OAuth
+- docs/research-findings.md — verified sources, versions, commits
+- docs/troubleshooting.md — callback, expired auth, scope, quota errors
+- docs/faq.md — honest answers
+- examples/claude-code.md, examples/opencode.md — tool configuration
