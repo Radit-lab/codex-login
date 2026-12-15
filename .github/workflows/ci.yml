@@ -1,0 +1,25 @@
+name: CI
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        node: [22, 24]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: Run tests
+        run: node --test "tests/*.test.mjs"
+      - name: CLI smoke tests
+        run: |
+          node src/cli.mjs --help
+          node src/cli.mjs explain
+          node src/cli.mjs classify chatgpt
+          node src/cli.mjs open
