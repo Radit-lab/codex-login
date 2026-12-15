@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: OmniRoute upstream
+    url: https://github.com/cheaper-inference/OmniRoute
+    about: Bugs in OmniRoute itself belong upstream.
+  - name: OpenAI Sign in with ChatGPT docs
+    url: https://developers.openai.com/siwc/token-sharing-open-source/sign-in
+    about: Official authentication contract.
