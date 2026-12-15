@@ -6,7 +6,7 @@ const run = promisify(execFile);
 
 test("CLI help, explain, classify and open --print work offline", async () => {
   const help = await run("node", ["src/cli.mjs", "--help"]);
-  assert.ok(help.stdout.includes("does not bypass") || help.stdout.includes("not a way to"));
+  assert.match(help.stdout.replace(/\s+/g, " "), /not a way to bypass mandatory phone verification/);
   const explain = await run("node", ["src/cli.mjs", "explain"]);
   assert.ok(explain.stdout.includes("/api/accounts/authorize"));
   assert.ok(explain.stdout.includes("/oauth/authorize"));
