@@ -1,0 +1,18 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+coverage/
+dist/
+.DS_Store
+# Credentials — never commit these
+auth.json
+**/auth.json
+.codex/
+.opencode/
+credentials*.json
+*token*.json
+*secret*.json
+diagnostic-report*.json
+report.json
