@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="560" viewBox="0 0 980 560" role="img" aria-label="Doctor command output">
+  <rect width="980" height="560" rx="14" fill="#0d1117"/>
+  <rect width="980" height="46" rx="14" fill="#161b22"/>
+  <circle cx="28" cy="23" r="7" fill="#ff5f57"/>
+  <circle cx="52" cy="23" r="7" fill="#febc2e"/>
+  <circle cx="76" cy="23" r="7" fill="#28c840"/>
+  <text x="490" y="29" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#8b949e">node src/cli.mjs doctor</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="19">
+    <text x="36" y="96" fill="#e6edf3" font-weight="700">CODEX AUTH ALTERNATIVE</text>
+    <text x="36" y="126" fill="#8b949e">Direct ChatGPT OAuth Integration</text>
+    <text x="36" y="176" fill="#3fb950">[OK]</text><text x="96" y="176" fill="#e6edf3">OmniRoute detected (v3.8.55)</text>
+    <text x="36" y="212" fill="#3fb950">[OK]</text><text x="96" y="212" fill="#e6edf3">Sign in with ChatGPT provider supported (&gt;= 3.8.54)</text>
+    <text x="36" y="248" fill="#3fb950">[OK]</text><text x="96" y="248" fill="#e6edf3">OmniRoute server reachable at http://127.0.0.1:20128</text>
+    <text x="36" y="284" fill="#3fb950">[OK]</text><text x="96" y="284" fill="#e6edf3">ChatGPT provider models detected</text>
+    <text x="36" y="320" fill="#3fb950">[OK]</text><text x="96" y="320" fill="#e6edf3">Callback port 1455 is available</text>
+    <text x="36" y="376" fill="#58a6ff">[INFO]</text><text x="116" y="376" fill="#e6edf3">Codex and ChatGPT OAuth are different flows</text>
+    <text x="36" y="432" fill="#e6edf3">Recommended connection:</text>
+    <text x="36" y="468" fill="#10a37f" font-weight="700">Sign in with ChatGPT</text>
+    <text x="36" y="504" fill="#8b949e">http://127.0.0.1:20128/dashboard/providers/chatgpt/connect</text>
+  </g>
+</svg>
