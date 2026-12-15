@@ -15,6 +15,7 @@
   <a href="https://github.com/Radit-lab/codex-phone-verification-alternative/actions"><img src="https://img.shields.io/github/actions/workflow/status/Radit-lab/codex-phone-verification-alternative/ci.yml?label=CI" alt="CI"></a>
   <img src="https://img.shields.io/badge/node-%3E%3D20-brightgreen" alt="Node.js >= 20">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey" alt="Windows, Linux, macOS">
+  <a href="https://github.com/Radit-lab/codex-phone-verification-alternative/commits/main"><img src="https://img.shields.io/github/last-commit/Radit-lab/codex-phone-verification-alternative" alt="Last commit"></a>
   <a href="https://github.com/Radit-lab/codex-phone-verification-alternative/stargazers"><img src="https://img.shields.io/github/stars/Radit-lab/codex-phone-verification-alternative?style=social" alt="GitHub Stars"></a>
 </p>
 
@@ -24,7 +25,8 @@
   <a href="#-two-different-oauth-flows">OAuth Comparison</a> •
   <a href="#-cli-commands">CLI Commands</a> •
   <a href="#-documentation">Documentation</a> •
-  <a href="#-faq">FAQ</a>
+  <a href="#-faq">FAQ</a> •
+  <a href="README.bn.md">বাংলা</a>
 </p>
 
 ---
@@ -49,7 +51,7 @@
 | 📚 **Verified research** | Every claim is checked against upstream source code, with versions and commits in [docs/research-findings.md](docs/research-findings.md). |
 
 <p align="center">
-  <img src="assets/doctor-terminal.svg" alt="Doctor command output showing a healthy ChatGPT provider setup" width="820">
+  <img src="assets/demo.gif" alt="Animated demo of the doctor command showing a healthy ChatGPT provider setup" width="820">
   <br>
   <em>Only checks that actually pass are shown as <code>[OK]</code> — nothing is faked.</em>
 </p>
@@ -196,6 +198,27 @@ Model:    a chatgpt-provider model id from GET /v1/models
 | [Research findings](docs/research-findings.md) | Verified sources, versions, and commits |
 | [Troubleshooting](docs/troubleshooting.md) | Callback, expired auth, scope, and quota errors |
 | [FAQ](docs/faq.md) | Honest answers, including the phone-number question |
+| [Architecture](docs/architecture.md) | Sequence diagram and module map |
+
+---
+
+## 🧪 Examples
+
+| Tool | Setup |
+|---|---|
+| [Claude Code](examples/claude-code.md) | Environment variables for bash and PowerShell, plus verification commands |
+| [OpenCode](examples/opencode.md) | OpenAI-compatible provider config for your local OmniRoute server |
+
+---
+
+## 🗺️ Roadmap
+
+- [x] Diagnostic CLI: `doctor`, `report`, `open`, `test-model`, `explain`, `classify`
+- [x] Verified OAuth research with upstream versions and commits
+- [x] Windows, Linux, and macOS CI
+- [ ] One-command install (`npx`) once the package is published
+- [ ] More gateway guides as upstream providers evolve
+- [ ] Community troubleshooting recipes from real setups
 
 ---
 
@@ -271,6 +294,13 @@ per-app/plan caps, and preview limitations still apply.
 
 No upstream code is copied into this repository; the CLI and docs are original
 work. This project is not affiliated with or endorsed by OpenAI, OmniRoute, or OpenCode.
+
+## 🤝 Contributing
+
+Issues and pull requests are welcome — especially real-world setup reports
+(sanitized, please: run `node src/cli.mjs report` and share that instead of
+raw logs). See [CONTRIBUTING.md](CONTRIBUTING.md) and
+[CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 
 ## 📄 License
 
