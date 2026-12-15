@@ -6,7 +6,7 @@ import { testModel } from "./connection-test.mjs";
 import { classifyAuthFlow } from "./provider-detector.mjs";
 import { sanitizeReport } from "./redact.mjs";
 
-const HELP = `codex-auth-alt — Codex Phone Verification Alternative
+const HELP = `codex-auth-alt - Codex Phone Verification Alternative
 
 Usage:
   codex-auth-alt doctor [--base-url URL] [--callback-port N] [--json]
@@ -22,9 +22,9 @@ Environment:
                       It is sent only to your OmniRoute server and never printed.
 
 Notes:
-  Direct ChatGPT OAuth is an alternative authentication method, not a way to
-  bypass mandatory phone verification. If OpenAI requires verification for
-  your account, you must complete it.
+  Direct ChatGPT OAuth is an alternative authentication method,
+  not a way to bypass mandatory phone verification.
+  If OpenAI requires verification for your account, you must complete it.
 `;
 
 const EXPLAIN = `Codex OAuth vs direct ChatGPT OAuth
