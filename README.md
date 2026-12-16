@@ -31,6 +31,19 @@
 
 ---
 
+<p align="center">
+  <img src="assets/flow.svg" alt="Three steps: paste the link, your agent sets up, you sign in" width="100%">
+</p>
+
+> [!TIP]
+> **TL;DR** — Don't connect the **Codex** provider. Connect **Sign in with
+> ChatGPT** in OmniRoute. Easiest way: paste the
+> [one-prompt setup](#-one-prompt-setup-with-your-ai-agent) below into your AI
+> agent and let it do everything except your browser sign-in.
+> Prefer doing it yourself? Run one command: `bash scripts/setup.sh`
+> (Linux/macOS) or `powershell -ExecutionPolicy Bypass -File scripts\setup.ps1`
+> (Windows).
+
 > [!IMPORTANT]
 > Direct ChatGPT authentication is an **alternative authentication method**,
 > not a method of bypassing mandatory security verification. If OpenAI
