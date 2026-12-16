@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 import { spawn } from "node:child_process";
+import { pathToFileURL } from "node:url";
 import { writeFile } from "node:fs/promises";
 import { runDoctor, formatDoctor, chatGptConnectUrl, DEFAULT_BASE_URL } from "./doctor.mjs";
 import { testModel } from "./connection-test.mjs";
@@ -156,7 +157,7 @@ export async function main(argv = process.argv.slice(2)) {
   return 2;
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   main().then((code) => { process.exitCode = code; }).catch((error) => {
     console.error(error.message);
     process.exitCode = 1;
