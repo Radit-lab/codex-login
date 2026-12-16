@@ -9,6 +9,7 @@ import { sanitizeReport } from "./redact.mjs";
 const HELP = `codex-auth-alt - Codex Phone Verification Alternative
 
 Usage:
+  codex-auth-alt setup [--base-url URL]
   codex-auth-alt doctor [--base-url URL] [--callback-port N] [--json]
   codex-auth-alt report [--base-url URL] [--out report.json]
   codex-auth-alt open [--base-url URL] [--launch]
@@ -51,6 +52,35 @@ the same thing as running Codex CLI itself, and plan limits/eligibility still
 apply. This project never bypasses mandatory verification.
 `;
 
+
+export function formatSetupSteps(report) {
+  const check = (id) => report.checks.find((c) => c.id === id);
+  const steps = [];
+  if (!check("omniroute-installed")?.ok) {
+    steps.push("Install OmniRoute: npm install -g omniroute");
+  } else if (!check("omniroute-chatgpt-provider-version")?.ok) {
+    steps.push("Update OmniRoute to v3.8.54 or newer: npm install -g omniroute@latest");
+  }
+  if (!report.server.reachable) {
+    steps.push("Start OmniRoute in a terminal and keep it running: omniroute");
+  }
+  if (!report.providers?.chatgpt) {
+    steps.push(`Open ${report.connectUrl} and choose Sign in with ChatGPT (provider: chatgpt), not the Codex provider. Complete browser sign-in with your own eligible ChatGPT account.`);
+  }
+  steps.push("Verify with a real model request: node src/cli.mjs test-model --model chatgpt/<model-id-from-/v1/models>");
+  steps.push("Point your coding tool at http://localhost:20128/v1 with your OmniRoute key and a chatgpt-provider model id. See examples/.");
+  return [
+    "SETUP PLAN",
+    "Direct ChatGPT OAuth through OmniRoute (not Codex CLI OAuth)",
+    "",
+    ...steps.map((step, i) => `${i + 1}. ${step}`),
+    "",
+    "Rules: use your own eligible ChatGPT account. Never share tokens or passwords.",
+    "If OpenAI requires phone verification for your account, complete it - this",
+    "tool does not bypass mandatory verification.",
+  ].join("\n");
+}
+
 function parseArgs(argv) {
   const args = { _: [] };
   for (let i = 0; i < argv.length; i += 1) {
@@ -91,6 +121,14 @@ export async function main(argv = process.argv.slice(2)) {
     console.log(url);
     console.log("Choose: Sign in with ChatGPT (provider: chatgpt) — not the Codex provider.");
     if (args.launch) openBrowser(url);
+    return 0;
+  }
+
+  if (command === "setup") {
+    const report = await runDoctor({ baseUrl, callbackPort: Number(args["callback-port"] ?? 1455) });
+    console.log(formatDoctor(report));
+    console.log("");
+    console.log(formatSetupSteps(report));
     return 0;
   }
 
