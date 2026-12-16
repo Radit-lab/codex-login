@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Three steps: paste the link, your agent sets up, you sign in">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#161b22"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="300" rx="24" fill="#0d1117"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <g>
+      <rect x="40" y="45" width="360" height="210" rx="20" fill="url(#card)" stroke="#30363d" stroke-width="2"/>
+      <circle cx="96" cy="101" r="26" fill="#10a37f"/>
+      <text x="96" y="112" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle">1</text>
+      <text x="140" y="112" font-size="27" font-weight="800" fill="#e6edf3">Paste one link</text>
+      <text x="72" y="160" font-size="20" fill="#9fb3c8">Give this repo link to your</text>
+      <text x="72" y="190" font-size="20" fill="#9fb3c8">AI agent with the one-prompt</text>
+      <text x="72" y="220" font-size="20" fill="#9fb3c8">setup text from the README.</text>
+    </g>
+    <path d="M412 150 h44 m-14 -12 l14 12 l-14 12" fill="none" stroke="#10a37f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g>
+      <rect x="468" y="45" width="360" height="210" rx="20" fill="url(#card)" stroke="#10a37f" stroke-width="2"/>
+      <circle cx="524" cy="101" r="26" fill="#10a37f"/>
+      <text x="524" y="112" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle">2</text>
+      <text x="568" y="112" font-size="27" font-weight="800" fill="#e6edf3">Agent sets up</text>
+      <text x="500" y="160" font-size="20" fill="#9fb3c8">It reads AGENTS.md, installs</text>
+      <text x="500" y="190" font-size="20" fill="#9fb3c8">OmniRoute, diagnoses, and</text>
+      <text x="500" y="220" font-size="20" fill="#9fb3c8">verifies with a real request.</text>
+    </g>
+    <path d="M840 150 h44 m-14 -12 l14 12 l-14 12" fill="none" stroke="#10a37f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g>
+      <rect x="896" y="45" width="344" height="210" rx="20" fill="url(#card)" stroke="#30363d" stroke-width="2"/>
+      <circle cx="952" cy="101" r="26" fill="#58a6ff"/>
+      <text x="952" y="112" font-size="28" font-weight="800" fill="#ffffff" text-anchor="middle">3</text>
+      <text x="996" y="112" font-size="27" font-weight="800" fill="#e6edf3">You sign in</text>
+      <text x="928" y="160" font-size="20" fill="#9fb3c8">One browser sign-in with</text>
+      <text x="928" y="190" font-size="20" fill="#9fb3c8">your own ChatGPT account.</text>
+      <text x="928" y="220" font-size="20" fill="#9fb3c8">That is the only manual step.</text>
+    </g>
+  </g>
+</svg>
