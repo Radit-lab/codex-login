@@ -44,8 +44,8 @@ your version — do not disable your OS security features to install anything.
 ## Install this diagnostic CLI
 
 ```bash
-git clone https://github.com/Radit-lab/codex-phone-verification-alternative.git
-cd codex-phone-verification-alternative
+git clone https://github.com/Radit-lab/codex-login.git
+cd codex-login
 node src/cli.mjs doctor
 node --test "tests/*.test.mjs"
 ```
