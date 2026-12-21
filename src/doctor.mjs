@@ -63,7 +63,7 @@ export async function runDoctor({
   checks.push({ id: "callback-port", ok: callback.free, label: callback.message });
 
   const report = sanitizeReport({
-    tool: "codex-phone-verification-alternative",
+    tool: "codex-login",
     version: "0.1.0",
     generatedAt: new Date().toISOString(),
     platform: process.platform,
