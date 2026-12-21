@@ -48,8 +48,8 @@ omniroute
 #    http://127.0.0.1:20128/dashboard/providers/chatgpt/connect
 
 # 3. এই repo clone করে diagnosis চালান
-git clone https://github.com/Radit-lab/codex-phone-verification-alternative.git
-cd codex-phone-verification-alternative
+git clone https://github.com/Radit-lab/codex-login.git
+cd codex-login
 node src/cli.mjs doctor
 
 # 4. আসল model request দিয়ে verify করুন

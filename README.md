@@ -10,13 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Radit-lab/codex-phone-verification-alternative/releases"><img src="https://img.shields.io/github/v/release/Radit-lab/codex-phone-verification-alternative?color=10a37f" alt="Release"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/Radit-lab/codex-phone-verification-alternative?color=blue" alt="License: MIT"></a>
-  <a href="https://github.com/Radit-lab/codex-phone-verification-alternative/actions"><img src="https://img.shields.io/github/actions/workflow/status/Radit-lab/codex-phone-verification-alternative/ci.yml?label=CI" alt="CI"></a>
+  <a href="https://github.com/Radit-lab/codex-login/releases"><img src="https://img.shields.io/github/v/release/Radit-lab/codex-login?color=10a37f" alt="Release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/Radit-lab/codex-login?color=blue" alt="License: MIT"></a>
+  <a href="https://github.com/Radit-lab/codex-login/actions"><img src="https://img.shields.io/github/actions/workflow/status/Radit-lab/codex-login/ci.yml?label=CI" alt="CI"></a>
   <img src="https://img.shields.io/badge/node-%3E%3D20-brightgreen" alt="Node.js >= 20">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey" alt="Windows, Linux, macOS">
-  <a href="https://github.com/Radit-lab/codex-phone-verification-alternative/commits/main"><img src="https://img.shields.io/github/last-commit/Radit-lab/codex-phone-verification-alternative" alt="Last commit"></a>
-  <a href="https://github.com/Radit-lab/codex-phone-verification-alternative/stargazers"><img src="https://img.shields.io/github/stars/Radit-lab/codex-phone-verification-alternative?style=social" alt="GitHub Stars"></a>
+  <a href="https://github.com/Radit-lab/codex-login/commits/main"><img src="https://img.shields.io/github/last-commit/Radit-lab/codex-login" alt="Last commit"></a>
+  <a href="https://github.com/Radit-lab/codex-login/stargazers"><img src="https://img.shields.io/github/stars/Radit-lab/codex-login?style=social" alt="GitHub Stars"></a>
 </p>
 
 <p align="center">
@@ -78,7 +78,7 @@ Codex, or any coding agent:
 
 ```text
 Set up this repository for me:
-https://github.com/Radit-lab/codex-phone-verification-alternative
+https://github.com/Radit-lab/codex-login
 Read AGENTS.md in the repo and follow its setup playbook exactly.
 Install and start OmniRoute if needed, then give me the Sign in with
 ChatGPT link so I can sign in myself. Verify everything with the
@@ -182,8 +182,8 @@ look for a way around it.
 ### 3. Diagnose with this CLI
 
 ```bash
-git clone https://github.com/Radit-lab/codex-phone-verification-alternative.git
-cd codex-phone-verification-alternative
+git clone https://github.com/Radit-lab/codex-login.git
+cd codex-login
 node src/cli.mjs doctor
 ```
 

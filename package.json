@@ -1,5 +1,5 @@
 {
-  "name": "codex-phone-verification-alternative",
+  "name": "codex-login",
   "version": "0.1.0",
   "description": "Explore a supported alternative to Codex CLI authentication using direct ChatGPT OAuth, with OmniRoute integration, diagnostics, and troubleshooting.",
   "type": "module",
@@ -41,10 +41,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/Radit-lab/codex-phone-verification-alternative.git"
+    "url": "https://github.com/Radit-lab/codex-login.git"
   },
-  "homepage": "https://github.com/Radit-lab/codex-phone-verification-alternative#readme",
+  "homepage": "https://github.com/Radit-lab/codex-login#readme",
   "bugs": {
-    "url": "https://github.com/Radit-lab/codex-phone-verification-alternative/issues"
+    "url": "https://github.com/Radit-lab/codex-login/issues"
   }
 }

@@ -7,7 +7,7 @@
 > verified upstream research, and troubleshooting. Not a verification bypass.
 
 AI agents: read AGENTS.md first and follow its setup playbook.
-Repository: https://github.com/Radit-lab/codex-phone-verification-alternative
+Repository: https://github.com/Radit-lab/codex-login
 
 ## Key facts
 - OmniRoute provider to connect: chatgpt (Sign in with ChatGPT), NOT codex

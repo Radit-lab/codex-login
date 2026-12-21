@@ -27,8 +27,8 @@ browser.
 
 1. **Clone and enter the repo** (skip if already inside it):
    ```bash
-   git clone https://github.com/Radit-lab/codex-phone-verification-alternative.git
-   cd codex-phone-verification-alternative
+   git clone https://github.com/Radit-lab/codex-login.git
+   cd codex-login
    ```
 2. **Check the environment** — Node.js >= 20 required (`node --version`).
    If missing, install Node.js LTS for the user's OS first.
